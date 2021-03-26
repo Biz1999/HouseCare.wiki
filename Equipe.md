@@ -1,14 +1,29 @@
 ### ALESSANDRO BIZ
+Graduando em Ciência da Computação pelo Centro Universitário FEI.
 
+***
 
 ### ARTHUR FABRIS GATTI
+Graduando em Ciência da Computação pelo Centro Universitário FEI.
+
+
+***
 
 
 ### ISLAN SILVA FIGUEREDO
+Graduando em Ciência da Computação pelo Centro Universitário FEI.
+
+
+***
 
 
 ### IVAN SANCHEZ TUZITA
+Graduando em Ciência da Computação pelo Centro Universitário FEI.
+
+
+***
 
 
 
 ### LUCAS DA SILVA OLIVEIRA
+Graduando em Ciência da Computação pelo Centro Universitário FEI.
