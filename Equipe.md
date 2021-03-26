@@ -4,12 +4,12 @@
 ### ARTHUR FABRIS GATTI
 
 
-### ISLAN SILVA
+### ISLAN SILVA FIGUEREDO
+   Conhecido por ter os órgãos genitais grande
+
+
+### IVAN SANCHES TUZITA
 
 
 
-### IVAN TUZITA
-
-
-
-### LUKAS COM K
+### LUCAS DA SILVA OLIVEIRA
