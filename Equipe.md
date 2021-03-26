@@ -11,7 +11,7 @@ Graduando em Ciência da Computação pelo Centro Universitário FEI.
 
 
 ### ISLAN SILVA FIGUEREDO
-Graduando em Ciência da Computação pelo Centro Universitário FEI.
+Possui técnologo em Logística pela UNIP, finalizado em 2014 e atualmente é aluno graduando em Ciência da Computação pelo Centro Universitário FEI. 
 
 
 ***
