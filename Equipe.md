@@ -8,8 +8,8 @@
    Conhecido por ter os órgãos genitais grande
 
 
-### IVAN SANCHES TUZITA
-
+### IVAN SANCHEZ TUZITA
+   Conhecido por ter os órgãos genitais minusculo
 
 
 ### LUCAS DA SILVA OLIVEIRA
