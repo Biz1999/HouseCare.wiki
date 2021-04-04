@@ -21,6 +21,7 @@
 
 ## HouseCare
 * Realiza gestão de todos os pagamentos e estornos.
+* Exibe prestadores de serviço para sua necessidade nas proximidades.
 * Realiza suporte aos usuários do aplicativo.
 * Dá relevância para prestadores de serviço com boa avaliação;
 
