@@ -16,7 +16,7 @@ Depois podemos escolher a forma de pagamento.
 
 Podemos escolher pagar no cartão previamente cadastrado.
 
-![](https://i.imgur.com/K5UTIux.png)
+![](https://i.imgur.com/wh0Gd2q.png)
 
 Podemos pagar diretamente ao prestador, e o recibo será enviado no nosso e-mail.
 
