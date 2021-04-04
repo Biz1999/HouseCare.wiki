@@ -6,9 +6,10 @@ Aluno : Arthur Gatti
 
 ## Casos de Finalização de Serviço e Pagamento  - Visão do cliente e Prestador
 
-| Primeiro cabeçalho  |  Fazer Agendamento  |
+|   |  Finalização de Serviço e Pagamento|
 | ------------------- | ------------------- |
-|  Identificador |  Célula de conteúdo |
+|  Identificador |  Principal: Cliente
+Secundário: Gerente |
 |  Atores |  Célula de conteúdo |
 |  Sumário |  Célula de conteúdo |
 |  Complexidade |  Célula de conteúdo |
