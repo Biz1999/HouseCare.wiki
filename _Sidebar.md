@@ -5,6 +5,9 @@
 * [Descrição](https://github.com/Biz1999/HouseCare/wiki/Descrição)
 * [Lista de Atividades de Negócio](https://github.com/Biz1999/HouseCare/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
 
+## Diagramas:
+* [Casos de Uso](https://github.com/Biz1999/HouseCare/wiki/Casos-de-Uso)
+
 ## Especificações:
 * [HC01 | Especificação | Finalização de Serviço e Pagamento](https://github.com/Biz1999/HouseCare/wiki/HC01-%7C-Especificacao-%7C-Finalização-de-Serviço-e-Pagamento)
 
