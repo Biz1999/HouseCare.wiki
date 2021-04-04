@@ -10,12 +10,12 @@ Aluno : Arthur Gatti
 | ------------------- | ------------------- |
 |  Identificador | HC01  |
 |  Atores |  Principal: Cliente e Prestador - Secundário: HouseCare |
-|  Sumário |  Célula de conteúdo |
-|  Complexidade |  Célula de conteúdo |
-|  Pré-Condições |  Célula de conteúdo |
-|  Pós-Condições |  Célula de conteúdo |
-|  Ponto de Inclusão |  Célula de conteúdo |
-|  Ponto de Extensão|  Célula de conteúdo |
+|  Sumário |  Permitir que o cliente avalie o prestador e pague pelo serviço prestado |
+|  Complexidade |  Baixa |
+|  Pré-Condições |  Serviço deve ter sido sinalizado com completado |
+|  Pós-Condições |  Finalização do Processo de interação com a HouseCare |
+|  Ponto de Inclusão |  Não há |
+|  Ponto de Extensão|  Não há |
 
 
 
