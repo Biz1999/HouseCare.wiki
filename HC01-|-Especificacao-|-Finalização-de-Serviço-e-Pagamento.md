@@ -8,9 +8,8 @@ Aluno : Arthur Gatti
 
 |   |  Finalização de Serviço e Pagamento|
 | ------------------- | ------------------- |
-|  Identificador |  Principal: Cliente
-Secundário: Gerente |
-|  Atores |  Célula de conteúdo |
+|  Identificador | HC01  |
+|  Atores |  Principal: Cliente e Prestador Secundário: HouseCare |
 |  Sumário |  Célula de conteúdo |
 |  Complexidade |  Célula de conteúdo |
 |  Pré-Condições |  Célula de conteúdo |
