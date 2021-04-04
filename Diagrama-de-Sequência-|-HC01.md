@@ -10,3 +10,4 @@ Passo a passo:
 * Cliente escolhe a forma de pagamento.
 * Sistema faz a requisição a plataforma de pagamento e envia um e-mail caso o pagamento seja concluído com sucesso.
 
+![Diagrama de Sequência Inicial](https://imgur.com/a/RgVX8EM)
