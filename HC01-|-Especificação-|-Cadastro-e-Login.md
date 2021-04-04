@@ -2,7 +2,7 @@ Especificação do Processo de Realizar o Cadastro/Login
 
 Aluno: Alessandro Biz
 
-![cadastro_login](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/especifica%C3%A7%C3%A3o_cadastro_e_login.png)
+![cadastro_login](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/especifica%C3%A7%C3%A3o_cadastro_e_login2.png)
 
 ## Casos de Finalização de Serviço e Pagamento  - Visão do cliente e Prestador
 
