@@ -1,4 +1,4 @@
-## HOUSECARE:
+## HouseCare:
 
 * [Home](https://github.com/Biz1999/HouseCare/wiki)
 * [Equipe](https://github.com/Biz1999/HouseCare/wiki/Equipe)
