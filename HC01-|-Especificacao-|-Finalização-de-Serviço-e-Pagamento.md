@@ -17,5 +17,12 @@ Aluno : Arthur Gatti
 |  Ponto de Inclusão |  Não há |
 |  Ponto de Extensão|  Não há |
 
+## Fluxo Principal
+
+| Ações do Ator |  Ações do Sistema  |
+| ------------------- | ------------------- |
+|  1- Prestador sinaliza conclusão do serviço |  Célula de conteúdo |
+|  Célula de conteúdo |  Célula de conteúdo |
+
 
 
