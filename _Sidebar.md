@@ -10,3 +10,6 @@
 
 ## Protótipos 
 * [Protótipo de Tela | HC01](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O1)
+
+## Diagramas de Sequência
+* [Diagrama de Sequência | HC01](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O1)
