@@ -4,3 +4,6 @@
 * [EQUIPE](https://github.com/Biz1999/HouseCare/wiki/Equipe)
 * [DESCRIÇÃO](https://github.com/Biz1999/HouseCare/wiki/Descrição)
 * [LISTA DE ATIVIDADES DE NEGÓCIO](https://github.com/Biz1999/HouseCare/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
+
+##Especificações
+* HC01 | Especificacao | Finalização de Serviço e Pagamento
