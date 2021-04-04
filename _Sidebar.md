@@ -12,4 +12,4 @@
 * [Protótipo de Tela | HC01](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O1)
 
 ## Diagramas de Sequência
-* [Diagrama de Sequência | HC01](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O1)
+* [Diagrama de Sequência | HC01](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Sequência-%7C-HC01)
