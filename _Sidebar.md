@@ -9,7 +9,9 @@
 * [Casos de Uso](https://github.com/Biz1999/HouseCare/wiki/Casos-de-Uso)
 
 ### Especificações:
+* [HC01 | Especificação | Cadastro e Login](https://github.com/Biz1999/HouseCare/wiki/HC01-%7C-Especifica%C3%A7%C3%A3o-%7C-Cadastro-e-Login)
 * [HC01 | Especificação | Finalização de Serviço e Pagamento](https://github.com/Biz1999/HouseCare/wiki/HC01-%7C-Especificacao-%7C-Finalização-de-Serviço-e-Pagamento)
+
 
 ### Protótipos 
 * [Protótipo de Tela | HC01](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O1)
