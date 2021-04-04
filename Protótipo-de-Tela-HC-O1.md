@@ -4,7 +4,7 @@ Aluno: Arthur Fabris Gatti
 
 Primeiramente deve-se o prestador finalizar o serviço.
 
-![](https://i.imgur.com/0adpXzk.png)
+![](https://i.imgur.com/6IWvixs.png)
 
 Após a finalização iniciamos o processo de feedback baseado em um NPS.
 
