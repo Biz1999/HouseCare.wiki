@@ -18,13 +18,13 @@ Podemos escolher pagar no cartão previamente cadastrado.
 
 ![](https://i.imgur.com/K5UTIux.png)
 
-Podemos pagar no boleto que será enviado no nosso e-mail.
+Podemos pagar diretamente ao prestador, e o recibo será enviado no nosso e-mail.
 
-![](https://i.imgur.com/rZsZhpb.png)
+![](https://i.imgur.com/EAIG0LY.png)
 
 Ou podemos realizar um PIX pegando as informações fornecidas pelo Prestador.
 
-![](https://i.imgur.com/5DbQnTf.png)
+![](https://i.imgur.com/XZ4GVsp.png)
 
 Por fim o usuário recebe o comprovante de serviço através do seu e-mail.
 
