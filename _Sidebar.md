@@ -1,18 +1,18 @@
-## HouseCare:
+### HouseCare:
 
 * [Home](https://github.com/Biz1999/HouseCare/wiki)
 * [Equipe](https://github.com/Biz1999/HouseCare/wiki/Equipe)
 * [Descrição](https://github.com/Biz1999/HouseCare/wiki/Descrição)
 * [Lista de Atividades de Negócio](https://github.com/Biz1999/HouseCare/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
 
-## Diagramas:
+### Diagramas:
 * [Casos de Uso](https://github.com/Biz1999/HouseCare/wiki/Casos-de-Uso)
 
-## Especificações:
+### Especificações:
 * [HC01 | Especificação | Finalização de Serviço e Pagamento](https://github.com/Biz1999/HouseCare/wiki/HC01-%7C-Especificacao-%7C-Finalização-de-Serviço-e-Pagamento)
 
-## Protótipos 
+### Protótipos 
 * [Protótipo de Tela | HC01](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O1)
 
-## Diagramas de Sequência
+### Diagramas de Sequência
 * [Diagrama de Sequência | HC01](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Sequência-%7C-HC01)
