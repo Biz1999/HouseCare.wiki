@@ -8,11 +8,11 @@ Primeiramente deve-se o prestador finalizar o serviço.
 
 Após a finalização iniciamos o processo de feedback baseado em um NPS.
 
-![](https://i.imgur.com/qLhvaW7.png)
+![](https://i.imgur.com/Ysk2QO6.png)
 
 Depois podemos escolher a forma de pagamento.
 
-![](https://i.imgur.com/yUAzz1u.png)
+![](https://i.imgur.com/WrbqgTY.png)
 
 Podemos escolher pagar no cartão previamente cadastrado.
 
