@@ -21,8 +21,10 @@ Aluno : Arthur Gatti
 
 | Ações do Ator |  Ações do Sistema  |
 | ------------------- | ------------------- |
-|  1- Prestador sinaliza conclusão do serviço |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |
+|  1- Prestador sinaliza conclusão do serviço |  2- Sistema envia para o cliente a tela de feedback |
+|  3- Cliente Responde o feedback |  4- Sistema armazena as informações e disponibiliza aos interessados|
+|  5- Cliente Escolhe a forma de Pagamento |  6- Sistema faz a requisição a plataforma de pagamento e envia um e-mail caso o pagamento seja concluído com sucesso |
+
 
 
 
