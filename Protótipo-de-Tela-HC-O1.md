@@ -1,1 +1,1 @@
-![](https://www.figma.com/file/mGzJtlrg5vWZlm7PNAwHjc/Prototyping-in-Figma?node-id=164%3A189)
+![](https://imgur.com/LxcoSLi)
