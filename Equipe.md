@@ -25,3 +25,4 @@ Graduando em Ciência da Computação pelo Centro Universitário FEI.
 
 ### LUCAS DA SILVA OLIVEIRA
 Graduando em Ciência da Computação pelo Centro Universitário FEI.
+Desenvolvedor Reactjs e Nodejs
