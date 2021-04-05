@@ -10,7 +10,7 @@
 
 ### Especificações:
 * [HC01 | Especificação | Cadastro e Login](https://github.com/Biz1999/HouseCare/wiki/HC01-%7C-Especifica%C3%A7%C3%A3o-%7C-Cadastro-e-Login)
-* [HC01 | Especificação | Finalização de Serviço e Pagamento](https://github.com/Biz1999/HouseCare/wiki/HC01-%7C-Especificacao-%7C-Finalização-de-Serviço-e-Pagamento)
+* [HC02 | Especificação | Finalização de Serviço e Pagamento](https://github.com/Biz1999/HouseCare/wiki/HC02-%7C-Especificacao-%7C-Finaliza%C3%A7%C3%A3o-de-Servi%C3%A7o-e-Pagamento)
 
 
 ### Protótipos 
