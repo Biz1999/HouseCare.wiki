@@ -1,0 +1,1 @@
+![diagrama de negocio](https://github.com/Biz1999/HouseCare/blob/main/diagrama_de_negocio.png)
