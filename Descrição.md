@@ -1,3 +1,3 @@
-HouseCare é um aplicativo para prover um intermedio de comunicação entre alguem com problemas em objetos na casa e pessoas que podem fornecer suporte para estes objetos.
+HouseCare é um aplicativo para prover um intermédio de comunicação entre alguém com problemas em objetos na casa e pessoas que podem fornecer suporte para estes objetos.
 
-Motivação: diariamente temos problemas com diversos objetos na nossa casa, geladeiras, chuveiros e etc, e temos que buscar em varios lugares como resolver o problema ou alguem que possa fornecer suporte para nós. Nossa motivação para desenvolver esse app é criar uma plataforma para fornecer um intermedio de facil acesso para essas pessoas que precisam de ajuda e quem pode prestar os serviços tecncos.
+Motivação: diariamente temos problemas com diversos objetos na nossa casa, geladeiras, chuveiros e etc, e temos que buscar em vários lugares como resolver o problema ou alguém que possa fornecer suporte para nós. Nossa motivação para desenvolver esse app é criar uma plataforma para fornecer um intermédio de fácil acesso para essas pessoas que precisam de ajuda e quem pode prestar os serviços técnicos.
