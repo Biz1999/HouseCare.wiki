@@ -1,1 +1,0 @@
-![HouseCare poster](https://imgur.com/WIec13i)
