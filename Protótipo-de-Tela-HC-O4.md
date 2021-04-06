@@ -7,7 +7,7 @@ Primeiramente o usuário deve clicar em "Consultar Serviços" disponível na pá
 
 ![](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/00_tela_inicial.png)
 
-## Opção para serviços localizados
+## Roteiro para serviços encontrados
 
 Logo em seguida são sugeridos alguns serviços, porém, o usuário tem a opção de buscar o serviço desejado.
 
@@ -27,4 +27,14 @@ Caso seja do interesse do cliente, ele pode realizar a contratação do serviço
 ![](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/05_contratacao_servico_fornecedor.png)
 
 
-## 
+## Roteiro para serviços não encontrados
+
+O usuário terá a opção de acionar o time da HouseCare, que irá atrás do serviço selecionado.
+
+![](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/06_servico_nao_localizado.png)
+
+Irá ser gerado um ticket do serviço desejado e o feedback para o cliente será por e-mail em até 2 dias úteis.
+
+![](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/07_abertura_ticket_nao_localizado.png)
+
+![](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/08_feedback.png)
