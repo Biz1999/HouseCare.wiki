@@ -15,7 +15,7 @@
 Classe filha de Login, assim herda seus atributos.
 
 
-|a dsgvsdfg |
+| |Entidade: Usuário |
 | ------------------- | ------------------- |
 |  Endereço |  Endereço do usuário |
 |  Idade | Idade do usuário |
