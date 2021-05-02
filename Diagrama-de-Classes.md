@@ -3,7 +3,7 @@
 ## Dicionário
 
 ### Classe Login
-| |Entidade: Login |
+|Entidade: Login||
 | ------------------- | ------------------- |
 |  Id |  Identificador único para cada login |
 |  Nome | Nome completo da pessoa |
@@ -15,7 +15,7 @@
 Classe filha de Login, assim herda seus atributos.
 
 
-| |Entidade: Usuário |
+|Entidade: Usuário| |
 | ------------------- | ------------------- |
 |  Endereço |  Endereço do usuário |
 |  Idade | Idade do usuário |
@@ -25,7 +25,7 @@ Classe filha de Login, assim herda seus atributos.
 ### Classe Funcionário
 Classe filha de Login, assim herda seus atributos.
 
-| |Entidade: Funcionário |
+|Entidade: Funcionário| |
 | ------------------- | ------------------- |
 |  Salário |  Salário (em reais) do funcionário |
 |  Cargo | Posição do funcionário |
@@ -33,7 +33,7 @@ Classe filha de Login, assim herda seus atributos.
 ### Classe Cliente
 Classe filha de Usuário, assim herda seus atributos.
 
-| |Entidade: Funcionário |
+| Entidade: Funcionário| |
 | ------------------- | ------------------- |
 |  Salário |  Salário (em reais) do funcionário |
 |  Cargo | Posição do funcionário |
