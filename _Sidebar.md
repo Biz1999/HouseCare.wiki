@@ -8,6 +8,7 @@
 ### Diagramas:
 * [Casos de Uso](https://github.com/Biz1999/HouseCare/wiki/Casos-de-Uso)
 * [Diagrama de Negócio](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Neg%C3%B3cio)
+* [Diagrama de Classes](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Classes)
 
 ### Especificações:
 * [HC01 | Especificação | Cadastro e Login](https://github.com/Biz1999/HouseCare/wiki/HC01-%7C-Especifica%C3%A7%C3%A3o-%7C-Cadastro-e-Login)
