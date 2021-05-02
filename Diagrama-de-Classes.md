@@ -3,7 +3,7 @@
 ## Dicionário
 
 ### Classe Login
-|Entidade: Login |
+| |Entidade: Login |
 | ------------------- | ------------------- |
 |  Id |  Identificador único para cada login |
 |  Nome | Nome completo da pessoa |
@@ -15,7 +15,7 @@
 Classe filha de Login, assim herda seus atributos.
 
 
-| |Entidade: Usuário |
+|a dsgvsdfg |
 | ------------------- | ------------------- |
 |  Endereço |  Endereço do usuário |
 |  Idade | Idade do usuário |
