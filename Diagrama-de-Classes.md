@@ -21,3 +21,11 @@ Classe filha de Login, assim herda seus atributos.
 |  Idade | Nome completo da pessoa |
 |  Data de Nascimento |  Código de pessoa física |
 |  Celular |  Email para acesso |
+
+### Classe Funcionário
+Classe filha de Login, assim herda seus atributos.
+
+| |Entidade: Usuário |
+| ------------------- | ------------------- |
+|  Salário |  Salário do funcionário |
+|  Idade | Idade do funcionário |
