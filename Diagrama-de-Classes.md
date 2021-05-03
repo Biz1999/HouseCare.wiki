@@ -3,37 +3,89 @@
 ## Dicionário
 
 ### Classe Login
-|Entidade: Login||
+|Entidade: Login| Descrição |
 | ------------------- | ------------------- |
-|  Id |  Identificador único para cada login |
-|  Nome | Nome completo da pessoa |
-|  CPF |  Código de pessoa física |
-|  Email |  Email para acesso |
-|  Senha |  Senha para acesso |
+|  id |  Identificador único para cada login |
+|  nome | Nome completo da pessoa |
+|  cpf |  Código de pessoa física |
+|  email |  Email para acesso |
+|  senha |  Senha para acesso |
 
 ### Classe Usuário
 Classe filha de Login, assim herda seus atributos.
 
-
-|Entidade: Usuário| |
+|Entidade: Usuário| Descrição |
 | ------------------- | ------------------- |
-|  Endereço |  Endereço do usuário |
-|  Idade | Idade do usuário |
-|  Data de Nascimento |  Data de nascimento do usuário |
-|  Celular |  Número de celular do usuário |
+|  endereço |  Endereço do usuário |
+|  idade | Idade do usuário |
+|  data_nascimento |  Data de nascimento do usuário |
+|  celular |  Número de celular do usuário |
 
 ### Classe Funcionário
 Classe filha de Login, assim herda seus atributos.
 
-|Entidade: Funcionário| |
+|Entidade: Funcionário| Descrição |
 | ------------------- | ------------------- |
-|  Salário |  Salário (em reais) do funcionário |
-|  Cargo | Posição do funcionário |
+|  salario |  Salário (em reais) do funcionário |
+|  cargo | Posição do funcionário |
 
 ### Classe Cliente
 Classe filha de Usuário, assim herda seus atributos.
 
-| Entidade: Funcionário| |
+|Entidade: Cliente| Descrição |
 | ------------------- | ------------------- |
-|  Salário |  Salário (em reais) do funcionário |
-|  Cargo | Posição do funcionário |
+|  cartao_pag |  Cartão (crédito/débito) do cliente |
+
+### Classe Prestador
+Classe filha de Usuário, assim herda seus atributos.
+
+|Entidade: Prestador| Descrição |
+| ------------------- | ------------------- |
+|  nota | Nota de avaliação do prestador no aplicativo |
+|  biografia | Biografia do prestador |
+
+### Classe Lojas
+Classe filha de Usuário, assim herda seus atributos.
+
+|Entidade: Lojas| Descrição |
+| ------------------- | ------------------- |
+|  itens | Itens para venda ao Prestador/Cliente |
+
+### Classe Pagamento
+Esta classe contém os atributos necessários para o cliente realizar o pagamento ao prestador de serviço.
+
+|Entidade: Pagamento| Descrição |
+| ------------------- | ------------------- |
+|  forma_pagamento | Forma de pagamento (PIX, Cartão ou dinheiro) |
+|  valor | Valor do serviço realizado pelo prestador|
+|  gorjeta | Porcentagem de gorjeta em relação ao valor total |
+|  nota_servico | Nota do serviço realizado |
+
+### Classe Serviço
+Esta classe contém os atributos referentes ao serviço que o prestador realizará ao cliente.
+
+|Entidade: Serviço| Descrição |
+| ------------------- | ------------------- |
+|  id_serviço | Identificador único para cada serviço |
+|  data_inicio | Data de início do serviço |
+|  duracao | Duração total do serviço |
+|  preco | Preço total do serviço |
+|  data_fim | Data do fim do serviço |
+
+### Classe Insumos
+Classe referente aos insumos vendidos pelas lojas e que o cliente/prestador podem comprar.
+
+|Entidade: Insumos| |
+| ------------------- | ------------------- |
+|  item | Identificador único do item |
+|  quantidade | Quantidade de itens disponíveis |
+|  preco | Valor unitário do insumo |
+
+### Classe Chat_suporte
+Classe referente ao suporte prestado ao cliente/prestador.
+
+|Entidade: Chat_suporte| |
+| ------------------- | ------------------- |
+|  conversa | Conversa entre suporte e cliente |
+|  id_ticket | Identificador único aberto ao iniciar uma conversa com o suporte |
+
