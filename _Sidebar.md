@@ -6,7 +6,6 @@
 * [Lista de Atividades de Negócio](https://github.com/Biz1999/HouseCare/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
 
 ### Diagramas:
-* [Casos de Uso](https://github.com/Biz1999/HouseCare/wiki/Casos-de-Uso)
 * [Diagrama de Negócio](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Neg%C3%B3cio)
 * [Diagrama de Classes](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Classes)
 
