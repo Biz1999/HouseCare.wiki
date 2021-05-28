@@ -22,5 +22,3 @@
 * [Protótipo de Tela | HC04](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O4)
 
 
-### Diagramas de Sequência
-* [Diagrama de Sequência | HC01](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Sequência-%7C-HC01)
