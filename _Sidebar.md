@@ -4,6 +4,7 @@
 * [Equipe](https://github.com/Biz1999/HouseCare/wiki/Equipe)
 * [Descrição](https://github.com/Biz1999/HouseCare/wiki/Descrição)
 * [Lista de Atividades de Negócio](https://github.com/Biz1999/HouseCare/wiki/Lista-de-Atividades-de-Neg%C3%B3cio)
+* [Histórias de Usuário](https://github.com/Biz1999/HouseCare/projects/1)
 
 ### Diagramas:
 * [Diagrama de Negócio](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Neg%C3%B3cio)
