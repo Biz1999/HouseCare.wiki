@@ -1,4 +1,4 @@
-![uml](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/trabalho.png)
+![uml](https://imgur.com/a/yzkeLG1)
 
 ## Dicionário
 
