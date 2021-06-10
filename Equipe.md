@@ -18,7 +18,7 @@ Possui tecnólogo em Logística pela UNIP, finalizado em 2014 e atualmente é al
 
 
 ### IVAN SANCHEZ TUZITA
-Graduando em Ciência da Computação pelo Centro Universitário FEI.
+Técnico de Informática pela ETEC Lauro Gomes. Graduando em Ciência da Computação pelo Centro Universitário FEI. Estagiário de Middleware na T-Systems do Brasil.
 
 
 ***
