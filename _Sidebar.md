@@ -22,4 +22,5 @@
 * [Protótipo de Tela | HC03](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O3)
 * [Protótipo de Tela | HC04](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O4)
 
-
+### Diagramas de Sequência
+* [Diagrama de Sequência | Pagamento](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Pagamento) 
