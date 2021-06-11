@@ -22,7 +22,7 @@ Depois de selecionar, o usuário deve clicar em "Entrar em contato" e então se 
 ![](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/chat.PNG)
 
 
-Caso seja do interesse do cliente, ele pode realizar a contratação do serviço
+O prestador irá aceitar a requisição do cliente.
 
 ![](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/servico%20aceito.PNG)
 
