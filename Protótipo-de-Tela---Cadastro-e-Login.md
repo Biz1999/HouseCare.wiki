@@ -17,5 +17,4 @@ Após realizar o cadastro, ou se já possui cadastro, o usuário realiza o login
 Já logado o usuário é redirecionado a Homepage, onde pode agendar e buscas novos serviços, além de consultar serviços já realizados
 
 ![homepage](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/cadastro_login/homepage.png)
-
 ![homepage2](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/aaaaaaaaaaaaa.PNG)
