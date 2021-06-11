@@ -1,4 +1,4 @@
-![uml](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/diagrama%20de%20classe.png)
+![diagrama de classes](https://github.com/Biz1999/HouseCare/blob/main/wiki_images/diagrama%20de%20classe.png)
 
 ## Dicionário
 
