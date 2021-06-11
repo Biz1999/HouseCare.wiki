@@ -20,7 +20,7 @@
 * [Protótipo de Tela | HC01](https://github.com/Biz1999/HouseCare/wiki/Prot%C3%B3tipo-de-Tela---Cadastro-e-Login) 
 * [Protótipo de Tela | HC02](https://github.com/Biz1999/HouseCare/wiki/Prot%C3%B3tipo-de-Tela-HC-O2)
 * [Protótipo de Tela | HC03](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O3)
-* [Protótipo de Tela | HC04](https://github.com/Biz1999/HouseCare/wiki/Protótipo-de-Tela-HC-O5)
+* [Protótipo de Tela | HC04](https://github.com/Biz1999/HouseCare/wiki/Prot%C3%B3tipo-de-Tela-HC-O4)
 
 ### Diagramas de Sequência
 * [Diagrama de Sequência | Cliente](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Cliente) 
