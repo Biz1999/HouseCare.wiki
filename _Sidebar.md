@@ -24,3 +24,4 @@
 
 ### Diagramas de Sequência
 * [Diagrama de Sequência | Cliente](https://github.com/Biz1999/HouseCare/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-Cliente) 
+* [Diagrama de Sequência | Prestador]() 
